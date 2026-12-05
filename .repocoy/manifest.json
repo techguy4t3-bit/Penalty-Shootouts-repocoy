@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "generator": "repocoy",
+  "originRepoName": "Penalty-Shootouts",
+  "sourceRepoId": "1133863411",
+  "sourceRepoFullName": "techguy4t3-bit/Penalty-Shootouts",
+  "boundaryCounts": {
+    "sourceFilesProtected": 2,
+    "includedFilesCount": 3,
+    "failedFilesCount": 0
+  },
+  "excludedSourceFilesCount": 2,
+  "publicRepoName": "Penalty-Shootouts-repocoy",
+  "publicRepoFullName": "techguy4t3-bit/Penalty-Shootouts-repocoy",
+  "publishedAt": "2026-12-05",
+  "headline": "Penalty Shootouts",
+  "description": "No repository description provided.",
+  "summary": "No repository description provided.",
+  "license": "CC-BY-4.0",
+  "primaryLanguage": "Unknown",
+  "includedFiles": [
+    "README.md",
+    "LICENSE",
+    ".repocoy/manifest.json"
+  ],
+  "previewImageSource": "none",
+  "selectedAssetIds": [],
+  "assetOverrides": {},
+  "assetReplacements": {},
+  "customFolders": [],
+  "customAssets": [],
+  "quarantineOverrideUnlocked": false,
+  "overriddenAssetIds": []
+}
